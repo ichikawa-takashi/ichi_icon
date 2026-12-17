@@ -1,0 +1,4 @@
+﻿path,character,pose,framing,width,height,background,version,prompt,status,sha256
+assets/icchy/icchy_guide_full_v001.png,icchy,笑顔・手のひらで案内,全身,1024,1536,transparent,v001,prompts/initial.md,approved,35090b20f1c5bdcbf78199de527aeffafd0ff55607385112b10043702ca3785b
+assets/kawacchi/kawacchi_wave_full_v001.png,kawacchi,笑顔・手を振る,全身,1312,1199,transparent,v001,prompts/initial.md,approved,c57cf7f8da3caed7574b6814b76a10d74cfd2d0d16dcaa3a5cecbd8f8aec8178
+assets/duo/duo_guide_wave_full_v001.png,duo,人物が案内・カワウソが手を振る,全身,1536,1024,transparent,v001,prompts/initial.md,approved,7a6b912e0480faa346d8a27f0e4956473728289e3a1af8be9c0141cd2e629093
